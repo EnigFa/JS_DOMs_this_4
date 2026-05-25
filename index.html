@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вкладки</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 40px 20px;
+        font-family: Arial, sans-serif;
+        background: #f3f6fb;
+        color: #1e293b;
+      }
+
+      #gen-container {
+        width: 1000px;
+        max-width: 100%;
+        margin: 0 auto;
+        display: flex;
+        border: 1px solid #cbd5e1;
+        border-radius: 14px;
+        overflow: hidden;
+        background: #ffffff;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      #tabs {
+        width: 220px;
+        padding: 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        background: #e8eef6;
+        border-right: 1px solid #cbd5e1;
+      }
+
+      .tab {
+        padding: 14px 16px;
+        border-radius: 10px;
+        background: #dbe5f0;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: 600;
+        transition:
+          background 0.2s ease,
+          color 0.2s ease;
+      }
+
+      .tab:hover {
+        background: #cddbeb;
+      }
+
+      .tab.is-active {
+        background: #2563eb;
+        color: #ffffff;
+      }
+
+      #content {
+        flex: 1;
+        padding: 24px;
+        background: #ffffff;
+      }
+
+      .content {
+        display: none;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .content.is-active {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="gen-container">
+      <div id="tabs">
+        <div id="tab1" class="tab is-active">HTML</div>
+        <div id="tab2" class="tab">CSS</div>
+        <div id="tab3" class="tab">JS</div>
+      </div>
+
+      <div id="content">
+        <div id="content1" class="content is-active">
+          HTML (HyperText Markup Language) — це стандартна мова розмітки для
+          створення веб-сторінок. Вона використовується для структурування та
+          форматування вмісту на веб-сторінках, таких як текст, зображення,
+          посилання та інші елементи. HTML дозволяє створювати структуру
+          документа за допомогою тегів, які визначають різні елементи, такі як
+          заголовки, абзаци, списки та багато іншого.
+        </div>
+
+        <div id="content2" class="content">
+          CSS (Cascading Style Sheets) — це мова стилів, яка використовується
+          для опису вигляду та форматування веб-сторінок. Вона дозволяє
+          визначати кольори, шрифти, розміри, відступи та інші візуальні аспекти
+          елементів на веб-сторінці. CSS працює разом з HTML, щоб створювати
+          привабливі та функціональні веб-сайти.
+        </div>
+
+        <div id="content3" class="content">
+          JavaScript — це мова програмування, яка використовується для створення
+          інтерактивного вмісту на веб-сторінках. Вона дозволяє динамічно
+          змінювати вміст та поведінку сторінки, реагуючи на дії користувача.
+          JavaScript працює разом з HTML та CSS, щоб створювати сучасні та
+          функціональні веб-сайти.
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
